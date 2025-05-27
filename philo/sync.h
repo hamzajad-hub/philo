@@ -6,7 +6,7 @@
 /*   By: hajadid <hajadid@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/23 14:01:33 by hajadid           #+#    #+#             */
-/*   Updated: 2025/02/23 14:01:34 by hajadid          ###   ########.fr       */
+/*   Updated: 2025/05/27 21:07:57 by hajadid          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,6 @@ typedef struct s_sync
 {
 	long			data;
 	pthread_mutex_t	mutex;
-	char			padding[64 - sizeof(long) - sizeof(pthread_mutex_t)];
 }					t_sync;
 
 void				sync_destroy(t_sync *sync);

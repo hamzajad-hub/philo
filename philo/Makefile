@@ -1,6 +1,6 @@
 NAME = philo
 CFLAGS = -Wall -Wextra -Werror -pthread -O3
-CC = cc
+CC = cc -fsanitize=thread
 SRC = philo.c parse.c utils.c init.c actions.c routines.c sync.c 
 OBJ_DIR = .obj/
 OBJ = $(SRC:%.c=$(OBJ_DIR)%.o)
